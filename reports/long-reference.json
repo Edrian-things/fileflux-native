@@ -1,0 +1,33 @@
+[
+  {
+    "plan": {
+      "tool": "compress",
+      "target": "mp4",
+      "preset": "balanced",
+      "megabytes": 25,
+      "resolution": 0,
+      "fps": 0,
+      "mute": false,
+      "codec": "h264",
+      "bitrate": 192,
+      "rate": 0,
+      "channels": 0,
+      "track": 1,
+      "start": 0,
+      "end": 0,
+      "normalize": false,
+      "lang": "auto",
+      "model": "medium",
+      "translate": false,
+      "quality": 90,
+      "width": 0,
+      "dpi": 150,
+      "pages": "",
+      "ocr": "auto"
+    },
+    "sha": "116f8997b60511f7f2764ff4044f4e43c0d5cb8ef02ac5db3c93fbe07315155c",
+    "size": 26932719,
+    "seconds": 7.727142300000196,
+    "read": 0.16143509999983507
+  }
+]

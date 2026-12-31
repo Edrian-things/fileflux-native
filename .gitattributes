@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.mq5 text eol=crlf
+*.sqlite3 binary
+*.ico binary
+*.cur binary
+*.ani binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.onnx binary
